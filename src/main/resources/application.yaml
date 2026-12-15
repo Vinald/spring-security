@@ -1,3 +1,20 @@
 spring:
   application:
     name: spring-security
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/bsn
+    username: username
+    password: password
+    dbcp2:
+      driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+        ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
